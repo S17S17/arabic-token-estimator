@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-token-estimator"
+version = "0.1.0"
+description = "Estimate tokens for Arabic text across LLM APIs — GPT, Claude, Llama, Gemini"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "RESISTENZA", email = "resistenza@example.com"}
+]
+keywords = ["arabic", "llm", "tokenizer", "gpt", "claude", "gemini", "llama", "nlp", "nlp", "arabic-nlp"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Text Processing :: Linguistic",
+]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov", "black", "ruff"]
+
+[project.scripts]
+arabic-tokens = "arabic_token_estimator.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/S17S17/arabic-token-estimator"
+Repository = "https://github.com/S17S17/arabic-token-estimator"
+Issues = "https://github.com/S17S17/arabic-token-estimator/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.black]
+line-length = 100
+target-version = ["py39", "py310", "py311"]
